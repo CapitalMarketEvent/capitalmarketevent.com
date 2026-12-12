@@ -1,110 +1,110 @@
 {
-  "updated": "2026-12-11T06:22:24.967680+00:00",
+  "updated": "2026-12-12T06:19:57.852611+00:00",
   "prices": {
     "DOW": {
-      "price": 49148.59,
-      "change": -1586.43,
-      "change_pct": -3.1269
+      "price": 48993.88,
+      "change": -144.25,
+      "change_pct": -0.2936
     },
     "SP": {
-      "price": 7046.57,
-      "change": -210.88,
-      "change_pct": -2.9057
+      "price": 7066.17,
+      "change": 20.38,
+      "change_pct": 0.2892
     },
     "NASDAQ": {
-      "price": 23334.34,
-      "change": -729.24,
-      "change_pct": -3.0305
+      "price": 23587.96,
+      "change": 248.02,
+      "change_pct": 1.0627
     },
     "RUT": {
-      "price": 2653.03,
-      "change": -82.55,
-      "change_pct": -3.0177
+      "price": 2646.16,
+      "change": -7.05,
+      "change_pct": -0.2657
     },
     "SPY": {
-      "price": 703.5,
-      "change": -24.27,
-      "change_pct": -3.3348
+      "price": 705.29,
+      "change": 3.67,
+      "change_pct": 0.5231
     },
     "QQQ": {
-      "price": 632.6,
-      "change": -24.2,
-      "change_pct": -3.6845
+      "price": 640.57,
+      "change": 12.06,
+      "change_pct": 1.9188
     },
     "IWM": {
-      "price": 264.13,
-      "change": -8.88,
-      "change_pct": -3.2526
+      "price": 263.25,
+      "change": -0.37,
+      "change_pct": -0.1404
     },
     "DIA": {
-      "price": 491.58,
-      "change": -17.3,
-      "change_pct": -3.3996
+      "price": 490.21,
+      "change": -0.89,
+      "change_pct": -0.1812
     },
     "VOO": {
-      "price": 646.73,
-      "change": -22.37,
-      "change_pct": -3.3432
+      "price": 648.43,
+      "change": 3.49,
+      "change_pct": 0.5411
     },
     "YM": {
-      "price": 49031.0,
-      "change": -42.0,
-      "change_pct": -0.0856
+      "price": 49032.0,
+      "change": -43.0,
+      "change_pct": -0.0876
     },
     "ES": {
-      "price": 7020.5,
-      "change": -10.25,
-      "change_pct": -0.1458
+      "price": 7068.75,
+      "change": 40.0,
+      "change_pct": 0.5691
     },
     "NQ": {
-      "price": 25770.75,
-      "change": -79.5,
-      "change_pct": -0.3075
+      "price": 26322.5,
+      "change": 500.0,
+      "change_pct": 1.9363
     },
     "RTY": {
-      "price": 2641.3,
-      "change": -4.0,
-      "change_pct": -0.1512
+      "price": 2646.4,
+      "change": 1.8,
+      "change_pct": 0.0681
     },
     "GOLD": {
-      "price": 3669.2,
-      "change": 5.1,
-      "change_pct": 0.1392
+      "price": 3743.7,
+      "change": 71.2,
+      "change_pct": 1.9387
     },
     "SILVER": {
-      "price": 42.71,
-      "change": 0.03,
-      "change_pct": 0.0703
+      "price": 43.29,
+      "change": 0.55,
+      "change_pct": 1.2797
     },
     "GLD": {
-      "price": 338.14,
-      "change": -12.01,
-      "change_pct": -3.43
+      "price": 340.79,
+      "change": 5.18,
+      "change_pct": 1.5435
     },
     "SLV": {
-      "price": 39.27,
-      "change": -2.96,
-      "change_pct": -7.0092
+      "price": 39.32,
+      "change": 0.76,
+      "change_pct": 1.9707
     },
     "BTC": {
-      "price": 46555.24,
-      "change": -323.89,
-      "change_pct": -0.6909
+      "price": 47541.65,
+      "change": 607.63,
+      "change_pct": 1.2946
     },
     "ETH": {
-      "price": 1440.08,
-      "change": -7.66,
-      "change_pct": -0.5291
+      "price": 1459.73,
+      "change": 11.14,
+      "change_pct": 0.769
     },
     "IBIT": {
-      "price": 26.75,
-      "change": -1.77,
-      "change_pct": -6.2202
+      "price": 26.28,
+      "change": -0.24,
+      "change_pct": -0.9053
     },
     "ETHA": {
-      "price": 33.1,
-      "change": -1.06,
-      "change_pct": -3.103
+      "price": 32.45,
+      "change": -0.34,
+      "change_pct": -1.0369
     }
   }
 }
