@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:19:57.852611+00:00",
+  "updated": "2026-12-13T05:25:04.755151+00:00",
   "prices": {
     "DOW": {
       "price": 48993.88,
@@ -72,9 +72,9 @@
       "change_pct": 1.9387
     },
     "SILVER": {
-      "price": 43.29,
-      "change": 0.55,
-      "change_pct": 1.2797
+      "price": 43.68,
+      "change": 0.94,
+      "change_pct": 2.1921
     },
     "GLD": {
       "price": 340.79,
@@ -87,14 +87,14 @@
       "change_pct": 1.9707
     },
     "BTC": {
-      "price": 47541.65,
-      "change": 607.63,
-      "change_pct": 1.2946
+      "price": 48393.13,
+      "change": 786.64,
+      "change_pct": 1.6524
     },
     "ETH": {
-      "price": 1459.73,
-      "change": 11.14,
-      "change_pct": 0.769
+      "price": 1485.25,
+      "change": 27.5,
+      "change_pct": 1.8865
     },
     "IBIT": {
       "price": 26.28,
