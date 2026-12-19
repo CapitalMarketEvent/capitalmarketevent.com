@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:44:18.114460+00:00",
+  "updated": "2026-12-19T17:57:37.207336+00:00",
   "prices": {
     "DOW": {
       "price": 49574.63,
@@ -19,7 +19,7 @@
     "RUT": {
       "price": 2687.17,
       "change": 18.98,
-      "change_pct": 0.7112
+      "change_pct": 0.7113
     },
     "SPY": {
       "price": 727.39,
@@ -47,34 +47,34 @@
       "change_pct": 1.9967
     },
     "YM": {
-      "price": 50022.0,
-      "change": 689.0,
-      "change_pct": 1.3966
+      "price": 49524.4,
+      "change": 191.4,
+      "change_pct": 0.388
     },
     "ES": {
-      "price": 7372.0,
-      "change": 140.25,
-      "change_pct": 1.9394
+      "price": 7215.06,
+      "change": -16.69,
+      "change_pct": -0.2308
     },
     "NQ": {
-      "price": 28104.75,
-      "change": 678.5,
-      "change_pct": 2.4739
+      "price": 27370.68,
+      "change": -55.57,
+      "change_pct": -0.2026
     },
     "RTY": {
-      "price": 2707.1,
-      "change": 24.1,
-      "change_pct": 0.8983
+      "price": 2651.13,
+      "change": -31.87,
+      "change_pct": -1.1879
     },
     "GOLD": {
-      "price": 3672.0,
-      "change": -18.8,
-      "change_pct": -0.5094
+      "price": 3677.9,
+      "change": -12.9,
+      "change_pct": -0.3495
     },
     "SILVER": {
-      "price": 43.03,
-      "change": 0.14,
-      "change_pct": 0.3265
+      "price": 42.75,
+      "change": -0.14,
+      "change_pct": -0.3241
     },
     "GLD": {
       "price": 333.99,
@@ -87,14 +87,14 @@
       "change_pct": -1.2817
     },
     "BTC": {
-      "price": 45702.07,
-      "change": 930.94,
-      "change_pct": 2.0793
+      "price": 47159.99,
+      "change": 1460.92,
+      "change_pct": 3.1968
     },
     "ETH": {
-      "price": 1502.24,
-      "change": 66.84,
-      "change_pct": 4.6565
+      "price": 1561.14,
+      "change": 46.26,
+      "change_pct": 3.0537
     },
     "IBIT": {
       "price": 25.82,
