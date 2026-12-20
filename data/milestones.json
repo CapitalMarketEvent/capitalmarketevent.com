@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:49:45.789870+00:00",
+  "generated": "2026-12-20T11:33:01.622916+00:00",
   "series": [
     {
       "symbol": "^DJI",
@@ -895,67 +895,67 @@
         {
           "level": 100,
           "first_close": "2007-01-24",
-          "close_price": 100.42,
+          "close_price": 100.1,
           "notes": ""
         },
         {
           "level": 150,
-          "first_close": "2014-02-27",
-          "close_price": 150.18,
+          "first_close": "2014-02-28",
+          "close_price": 150.07,
           "notes": ""
         },
         {
           "level": 200,
           "first_close": "2017-02-14",
-          "close_price": 200.76,
+          "close_price": 200.1,
           "notes": ""
         },
         {
           "level": 250,
           "first_close": "2018-01-26",
-          "close_price": 250.97,
+          "close_price": 250.15,
           "notes": ""
         },
         {
           "level": 300,
-          "first_close": "2020-01-16",
-          "close_price": 300.89,
+          "first_close": "2020-01-17",
+          "close_price": 300.85,
           "notes": ""
         },
         {
           "level": 350,
-          "first_close": "2021-01-07",
-          "close_price": 351.14,
+          "first_close": "2021-01-08",
+          "close_price": 351.99,
           "notes": ""
         },
         {
           "level": 400,
-          "first_close": "2021-07-01",
-          "close_price": 401.3,
+          "first_close": "2021-07-02",
+          "close_price": 403.05,
           "notes": ""
         },
         {
           "level": 450,
           "first_close": "2023-12-13",
-          "close_price": 453.75,
+          "close_price": 452.28,
           "notes": ""
         },
         {
           "level": 500,
-          "first_close": "2024-03-12",
-          "close_price": 500.4,
+          "first_close": "2024-03-20",
+          "close_price": 503.91,
           "notes": ""
         },
         {
           "level": 550,
-          "first_close": "2024-07-16",
-          "close_price": 550.43,
+          "first_close": "2024-09-19",
+          "close_price": 554.59,
           "notes": ""
         },
         {
           "level": 600,
-          "first_close": "2025-02-19",
-          "close_price": 601.12,
+          "first_close": "2025-06-26",
+          "close_price": 601.7,
           "notes": ""
         }
       ]
