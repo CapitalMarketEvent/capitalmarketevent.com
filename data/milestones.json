@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T11:33:01.622916+00:00",
+  "generated": "2026-12-27T12:34:56.496461+00:00",
   "series": [
     {
       "symbol": "^DJI",
@@ -968,67 +968,67 @@
         {
           "level": 50,
           "first_close": "1999-07-09",
-          "close_price": 50.37,
+          "close_price": 50.29,
           "notes": ""
         },
         {
           "level": 100,
           "first_close": "2015-03-02",
-          "close_price": 100.37,
+          "close_price": 100.2,
           "notes": ""
         },
         {
           "level": 150,
-          "first_close": "2017-12-18",
-          "close_price": 150.04,
+          "first_close": "2018-01-03",
+          "close_price": 151.09,
           "notes": ""
         },
         {
           "level": 200,
           "first_close": "2019-12-16",
-          "close_price": 200.81,
+          "close_price": 200.46,
           "notes": ""
         },
         {
           "level": 250,
           "first_close": "2020-07-08",
-          "close_price": 250.99,
+          "close_price": 250.55,
           "notes": ""
         },
         {
           "level": 300,
-          "first_close": "2020-12-17",
-          "close_price": 300.23,
+          "first_close": "2020-12-28",
+          "close_price": 301.88,
           "notes": ""
         },
         {
           "level": 350,
           "first_close": "2021-07-12",
-          "close_price": 351.36,
+          "close_price": 350.75,
           "notes": ""
         },
         {
           "level": 400,
           "first_close": "2023-12-18",
-          "close_price": 401.06,
+          "close_price": 400.36,
           "notes": ""
         },
         {
           "level": 450,
           "first_close": "2024-05-24",
-          "close_price": 452.01,
+          "close_price": 451.22,
           "notes": ""
         },
         {
           "level": 500,
-          "first_close": "2024-11-06",
-          "close_price": 500.51,
+          "first_close": "2024-11-07",
+          "close_price": 507.51,
           "notes": ""
         },
         {
           "level": 550,
           "first_close": "2025-07-03",
-          "close_price": 552.98,
+          "close_price": 552.01,
           "notes": ""
         }
       ]
