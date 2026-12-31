@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:39:54.981765+00:00",
+  "updated": "2026-12-31T01:11:53.387063+00:00",
   "prices": {
     "DOW": {
       "price": 49962.51,
@@ -57,14 +57,14 @@
       "change_pct": -1.7092
     },
     "BTC": {
-      "price": 49880.84,
-      "change": 1851.59,
-      "change_pct": 3.8551
+      "price": 51468.44,
+      "change": 1718.92,
+      "change_pct": 3.4552
     },
     "ETH": {
-      "price": 1586.13,
-      "change": 50.2,
-      "change_pct": 3.2684
+      "price": 1648.84,
+      "change": 67.47,
+      "change_pct": 4.2666
     },
     "IBIT": {
       "price": 27.3,
