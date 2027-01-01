@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:30:08.548626+00:00",
+  "updated": "2027-01-01T20:39:35.960856+00:00",
   "prices": {
     "DOW": {
       "price": 49520.78,
@@ -19,7 +19,7 @@
     "RUT": {
       "price": 2621.44,
       "change": -24.06,
-      "change_pct": -0.9095
+      "change_pct": -0.9096
     },
     "SPY": {
       "price": 723.41,
@@ -57,14 +57,14 @@
       "change_pct": 4.4206
     },
     "BTC": {
-      "price": 49124.71,
-      "change": -191.05,
-      "change_pct": -0.3874
+      "price": 48859.0,
+      "change": -456.76,
+      "change_pct": -0.9262
     },
     "ETH": {
-      "price": 1588.22,
-      "change": -9.16,
-      "change_pct": -0.5734
+      "price": 1605.06,
+      "change": 7.68,
+      "change_pct": 0.4808
     },
     "IBIT": {
       "price": 27.86,
